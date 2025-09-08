@@ -1,0 +1,1 @@
+Problema satisfiabilității booleene (SAT), canonică NP-completă, are aplicații în verificarea circuitelor, criptanaliză sau alocarea resurselor. Algoritmi precum DPLL și CDCL reduc spațiul de căutare, permițând rezolvarea instanțelor mari. Tema propune implementarea unui SAT solver folosit ulterior pentru problema 3-colorare a unui graf.
